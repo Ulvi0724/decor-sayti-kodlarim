@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decoriva - Modern E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Decoriva</div>
+            <ul class="nav-links">
+                <li><a href="#">Ana Səhifə</a></li>
+                <li><a href="#products">Məhsullar</a></li>
+                <li><a href="#cart-section">Səbət (<span id="cart-count">0</span>)</a></li>
+            </ul>
+            <div id="user-display">
+                <button id="login-trigger">Giriş</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Eviniz üçün Müasir Toxunuş</h1>
+            <div class="hero-btns">
+                <button id="greet-btn">İstifadəçi Salamla</button>
+                <input type="color" id="bg-color-picker" title="Arxa fonu dəyiş">
+            </div>
+            <p id="welcome-msg"></p>
+        </section>
+
+        <section class="container add-product-section">
+            <h2>Yeni Məhsul Panel</h2>
+            <div class="add-form">
+                <input type="text" id="new-p-name" placeholder="Məhsulun adı">
+                <input type="number" id="new-p-price" placeholder="Qiyməti (AZN)">
+                <input type="text" id="new-p-img" placeholder="Şəkil linki (URL)">
+                <button id="add-p-btn">Siyahıya Əlavə Et</button>
+            </div>
+        </section>
+
+        <section id="products" class="container">
+            <h2>Məhsullarımız</h2>
+            <div class="product-grid" id="product-list">
+                </div>
+        </section>
+
+        <section id="cart-section" class="container">
+            <h2>Səbətiniz</h2>
+            <div id="cart-items" class="cart-container">
+                </div>
+            <div class="cart-controls">
+                <button id="clear-cart" class="btn-delete">Səbəti Tamamilə Boşalt</button>
+            </div>
+        </section>
+
+        <section id="feedback" class="container">
+            <h2>Rəy və Təkliflər</h2>
+            <div class="feedback-box">
+                <textarea id="feedback-text" maxlength="200" placeholder="Fikirlərinizi bizimlə bölüşün..."></textarea>
+                <p>Simvol: <span id="char-counter">0</span>/200</p>
+                <button id="send-feedback">Göndər</button>
+            </div>
+            <div id="feedback-list"></div>
+        </section>
+
+        <section id="contact" class="container login-section">
+            <h2>Hesaba Giriş</h2>
+            <form id="login-form">
+                <input type="email" id="user-email" placeholder="E-poçt ünvanı" required>
+                <input type="password" id="user-pass" placeholder="Şifrə (min. 8 simvol)" required>
+                <p id="pass-error" class="error-text">Şifrə ən azı 8 simvol olmalıdır!</p>
+                <button type="submit">Daxil Ol</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Decoriva Online Store. Bütün hüquqlar qorunur.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
